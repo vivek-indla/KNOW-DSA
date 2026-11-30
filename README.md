@@ -39,6 +39,7 @@
 | [0704-binary-search](https://github.com/vivek-indla/KNOW-DSA/tree/master/0704-binary-search) |
 | [0713-subarray-product-less-than-k](https://github.com/vivek-indla/KNOW-DSA/tree/master/0713-subarray-product-less-than-k) |
 | [0735-asteroid-collision](https://github.com/vivek-indla/KNOW-DSA/tree/master/0735-asteroid-collision) |
+| [0739-daily-temperatures](https://github.com/vivek-indla/KNOW-DSA/tree/master/0739-daily-temperatures) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/vivek-indla/KNOW-DSA/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0867-transpose-matrix](https://github.com/vivek-indla/KNOW-DSA/tree/master/0867-transpose-matrix) |
 | [0875-koko-eating-bananas](https://github.com/vivek-indla/KNOW-DSA/tree/master/0875-koko-eating-bananas) |
@@ -325,6 +326,7 @@
 | [0234-palindrome-linked-list](https://github.com/vivek-indla/KNOW-DSA/tree/master/0234-palindrome-linked-list) |
 | [0496-next-greater-element-i](https://github.com/vivek-indla/KNOW-DSA/tree/master/0496-next-greater-element-i) |
 | [0735-asteroid-collision](https://github.com/vivek-indla/KNOW-DSA/tree/master/0735-asteroid-collision) |
+| [0739-daily-temperatures](https://github.com/vivek-indla/KNOW-DSA/tree/master/0739-daily-temperatures) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/vivek-indla/KNOW-DSA/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1019-next-greater-node-in-linked-list](https://github.com/vivek-indla/KNOW-DSA/tree/master/1019-next-greater-node-in-linked-list) |
 | [1472-design-browser-history](https://github.com/vivek-indla/KNOW-DSA/tree/master/1472-design-browser-history) |
@@ -395,6 +397,7 @@
 |  |
 | ------- |
 | [0496-next-greater-element-i](https://github.com/vivek-indla/KNOW-DSA/tree/master/0496-next-greater-element-i) |
+| [0739-daily-temperatures](https://github.com/vivek-indla/KNOW-DSA/tree/master/0739-daily-temperatures) |
 | [1019-next-greater-node-in-linked-list](https://github.com/vivek-indla/KNOW-DSA/tree/master/1019-next-greater-node-in-linked-list) |
 | [2487-remove-nodes-from-linked-list](https://github.com/vivek-indla/KNOW-DSA/tree/master/2487-remove-nodes-from-linked-list) |
 ## Ternary Search
