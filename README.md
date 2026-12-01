@@ -33,6 +33,7 @@
 | [0410-split-array-largest-sum](https://github.com/vivek-indla/KNOW-DSA/tree/master/0410-split-array-largest-sum) |
 | [0485-max-consecutive-ones](https://github.com/vivek-indla/KNOW-DSA/tree/master/0485-max-consecutive-ones) |
 | [0496-next-greater-element-i](https://github.com/vivek-indla/KNOW-DSA/tree/master/0496-next-greater-element-i) |
+| [0503-next-greater-element-ii](https://github.com/vivek-indla/KNOW-DSA/tree/master/0503-next-greater-element-ii) |
 | [0540-single-element-in-a-sorted-array](https://github.com/vivek-indla/KNOW-DSA/tree/master/0540-single-element-in-a-sorted-array) |
 | [0560-subarray-sum-equals-k](https://github.com/vivek-indla/KNOW-DSA/tree/master/0560-subarray-sum-equals-k) |
 | [0643-maximum-average-subarray-i](https://github.com/vivek-indla/KNOW-DSA/tree/master/0643-maximum-average-subarray-i) |
@@ -325,6 +326,7 @@
 | [0094-binary-tree-inorder-traversal](https://github.com/vivek-indla/KNOW-DSA/tree/master/0094-binary-tree-inorder-traversal) |
 | [0234-palindrome-linked-list](https://github.com/vivek-indla/KNOW-DSA/tree/master/0234-palindrome-linked-list) |
 | [0496-next-greater-element-i](https://github.com/vivek-indla/KNOW-DSA/tree/master/0496-next-greater-element-i) |
+| [0503-next-greater-element-ii](https://github.com/vivek-indla/KNOW-DSA/tree/master/0503-next-greater-element-ii) |
 | [0735-asteroid-collision](https://github.com/vivek-indla/KNOW-DSA/tree/master/0735-asteroid-collision) |
 | [0739-daily-temperatures](https://github.com/vivek-indla/KNOW-DSA/tree/master/0739-daily-temperatures) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/vivek-indla/KNOW-DSA/tree/master/0921-minimum-add-to-make-parentheses-valid) |
@@ -397,6 +399,7 @@
 |  |
 | ------- |
 | [0496-next-greater-element-i](https://github.com/vivek-indla/KNOW-DSA/tree/master/0496-next-greater-element-i) |
+| [0503-next-greater-element-ii](https://github.com/vivek-indla/KNOW-DSA/tree/master/0503-next-greater-element-ii) |
 | [0739-daily-temperatures](https://github.com/vivek-indla/KNOW-DSA/tree/master/0739-daily-temperatures) |
 | [1019-next-greater-node-in-linked-list](https://github.com/vivek-indla/KNOW-DSA/tree/master/1019-next-greater-node-in-linked-list) |
 | [2487-remove-nodes-from-linked-list](https://github.com/vivek-indla/KNOW-DSA/tree/master/2487-remove-nodes-from-linked-list) |
