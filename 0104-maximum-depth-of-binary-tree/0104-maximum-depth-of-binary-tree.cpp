@@ -12,22 +12,9 @@
 class Solution {
 public:
     int maxDepth(TreeNode* root) {
-        vector<vector<int>> ans;
-        if(root==NULL) return ans.size();
-        queue<TreeNode*> qu;
-        qu.push(root);
-        while(!qu.empty()){
-            int size=qu.size();
-            vector<int> level;
-            for(int i=0;i<size;i++){
-                TreeNode* node=qu.front();
-                qu.pop();
-                if(node->left!=NULL) qu.push(node->left);
-                if(node->right!=NULL) qu.push(node->right);
-                level.push_back(node->val);
-            }
-            ans.push_back(level);
-        }
-        return ans.size();
+        if(root==NULL) return NULL;
+        int lsub=maxDepth(root->left);
+        int rsub=maxDepth(root->right);
+         return 1+max(lsub,rsub);
     }
 };
