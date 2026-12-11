@@ -325,6 +325,7 @@
 | ------- |
 | [0020-valid-parentheses](https://github.com/vivek-indla/KNOW-DSA/tree/master/0020-valid-parentheses) |
 | [0094-binary-tree-inorder-traversal](https://github.com/vivek-indla/KNOW-DSA/tree/master/0094-binary-tree-inorder-traversal) |
+| [0155-min-stack](https://github.com/vivek-indla/KNOW-DSA/tree/master/0155-min-stack) |
 | [0234-palindrome-linked-list](https://github.com/vivek-indla/KNOW-DSA/tree/master/0234-palindrome-linked-list) |
 | [0402-remove-k-digits](https://github.com/vivek-indla/KNOW-DSA/tree/master/0402-remove-k-digits) |
 | [0496-next-greater-element-i](https://github.com/vivek-indla/KNOW-DSA/tree/master/0496-next-greater-element-i) |
@@ -376,6 +377,7 @@
 ## Design
 |  |
 | ------- |
+| [0155-min-stack](https://github.com/vivek-indla/KNOW-DSA/tree/master/0155-min-stack) |
 | [1472-design-browser-history](https://github.com/vivek-indla/KNOW-DSA/tree/master/1472-design-browser-history) |
 ## Doubly-Linked List
 |  |
